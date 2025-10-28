@@ -20,7 +20,8 @@ On Monday we met up and finished the project proposal. Additionally, we planned 
 - nda? 
 
 ## Week 5
-- miscommunicatie met teaching team
+- miscommunicatie met teaching team/prorail
+- main point of communication
 
 
 ## Week 6
