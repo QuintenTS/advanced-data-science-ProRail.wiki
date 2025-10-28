@@ -11,10 +11,21 @@ On Friday we received an email from our TA with an introduction and information 
 
 ## Week 4
 On Monday we met up and finished the project proposal. Additionally, we planned in a meeting with our TA to meet him and get some feedback on the proposal and the work so far. On Tuesday was our first meeting
+- project manager aangewezen
+- feedback gekregen op proposal
+- proposal ingeleverd
+- zie notulen van meeting 
+- weekly meetings gepland 
+- data verder afmaken
+- nda? 
 
 ## Week 5
+- miscommunicatie met teaching team
+
 
 ## Week 6
+- midterm meeting deze week
+- feedback verwerkt
 
 ## Week 7
 
