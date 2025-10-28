@@ -1,12 +1,16 @@
 # Backlog diary
-
+A description of our activities and collaboration for each week. 
 
 ## Week 2
-
+After the group formation was published, we made a group chat. This way communication is easier. Furthermore, we created a Google Drive and GitHub repository for online collaboration. Because we already had access to the raw data, we could start the data exploration phase. After taking a first look, we had some questions for ProRail. We met together online to discuss what we exactly wanted to ask ProRail. Afterwards, we sent an email to plan in an online meeting to ask these questions and also plan in a midterm meeting. 
 
 ## Week 3
+After the morning lecture, we met up to prepare for our meeting with ProRail. At the online meeting with ProRail we received a lot of answers on the data, which we will use for cleaning the dataset, and aligned our expectations on the final deliverables. 
+The day after we met up with the group again to discuss how we are going to clean the dataset; which rows and columns need to be removed, but also writing the code for removing these parts. We divided tasks for the week.
+On Friday we received an email from our TA with an introduction and information about our first deadline, Milestone 1. On the weekend we started working on the project proposal, which needed to be handed in the Tuesday afterwards.
 
 ## Week 4
+On Monday we met up and finished the project proposal. Additionally, we planned in a meeting with our TA to meet him and get some feedback on the proposal and the work so far. On Tuesday was our first meeting
 
 ## Week 5
 
