@@ -16,24 +16,40 @@ On Monday we met up and finished the project proposal. Additionally, we planned 
 - proposal ingeleverd
 - zie notulen van meeting 
 - weekly meetings gepland 
-- data verder afmaken
-- nda? 
+- data verder cleanen
+- sprint planning beter indelen
+- first tests on cleaned data 
 
 ## Week 5
 - miscommunicatie met teaching team/prorail
 - main point of communication
-
+- processing data, numerical data set
+- first regression 
+- visualisations 
 
 ## Week 6
+- verder werken aan regressiemodel 
+- presentatie afmaken 
 - midterm meeting deze week
 - feedback verwerkt
 
 ## Week 7
+- update company supervisor, go back to bsuiness value, ask questions
+- grouping locations 
+- start reporting
+- explore rejected data
+- datastory 
 
 ## Week 8
+- explore rejected data
+- renew numeric dataset
+- cleaned dataset
 
 ## Week 9
-
+- final cleaning code
+- final visualisations
+- backlog
+- hand in report
 
 ## Week 10
 The most important thing this week is preparing for the end presentation. On Monday we make the final adjustments, finish and practice the presentation. The previous week we also had a trial run with the TA, so we had time over the weekend to improve the presentation. Ultimately, to make it more professional and gain more confidence in our presentation skills. The trial run on Monday is to practice for time constraints and to see if every group member has the skill to clearly convey the complexity of the project. Afterwards we ask questions to each other to practice giving clear answers.
