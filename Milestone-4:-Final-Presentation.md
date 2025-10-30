@@ -1,1 +1,1 @@
-_final ppt_
+Final presentation will be held on Tuesday November 4. The final PowerPoint is not finished yet at this time, but will be handed in on [BrightSpace](https://brightspace.tudelft.nl/d2l/lms/dropbox/user/folder_submit_files.d2l?db=156255&grpid=817778&isprv=0&bp=0&ou=774470) 
