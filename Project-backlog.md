@@ -1,5 +1,5 @@
 # Backlog diary
-A description of our activities and collaboration for each week. Each TA meeting had an agenda and minutes, which is saved into the Google drive in the folder ["Meetings"](https://drive.google.com/drive/folders/1Z9cKcHmwXPcj2OVyrGjCXdR1x_C_p786?usp=sharing). 
+This contains a description of our activities and collaboration for each week. Each TA meeting had an agenda and minutes, which is saved into the Google drive in the folder ["Meetings"](https://drive.google.com/drive/folders/1Z9cKcHmwXPcj2OVyrGjCXdR1x_C_p786?usp=sharing). Some group meeting were more relevant than others, so this folder also contains several minutes on group meetings.   
 
 ## Week 2
 After the group formation was published, we made a group chat. This way communication is easier. Furthermore, we created a Google Drive and GitHub repository for online collaboration. Because we already had access to the raw data, we could start the data exploration phase. After taking a first look, we had some questions for ProRail. We met together online to discuss what we exactly wanted to ask ProRail. Afterwards, we sent an email to plan in an online meeting to ask these questions and also plan in a midterm meeting. 
@@ -16,20 +16,22 @@ On Monday we met up and finished the project proposal. Additionally, we planned 
 - Planned in weekly TA meetings
 As aforementioned, the minutes for every TA meeting can be found in the Google Drive. 
 
-Afterwards, we finished the proposal by processing the TA feedback, continued with refining the code for data cleaning, and started first test on the cleaned data. Furthermore, we updated our project management by making the sprint planning more detailed. 
+Afterwards, we finished the proposal by processing the TA feedback, continued with refining the code for data cleaning, and started first test on the cleaned data. Furthermore, we updated our project management by making the sprint planning more detailed. We also tried to work with issues within Github. 
 
 ## Week 5
-- miscommunicatie met teaching team/prorail
-- main point of communication
-- processing data, numerical data set
-- first regression 
-- visualisations 
+We improved project management by adding a sprint planning session to every group meeting. After exploring issuing sprint tasks in Github (first two weeks were added), we collectively decided to keep it more simple and clear with a [sprint planning Excel](https://docs.google.com/spreadsheets/d/1AhKPWEFEdTLUVR9UldVOJnaR1EPhml0DIV9aVJT60WQ/edit?gid=0#gid=0).
+Originally, we had planned to have our midterm weeting in this week. However, after careful consideration and contact with the TA, we decided that it was better to move this to a week later. This resulted in miscommunication between us, the teaching team, the company, and vice versa.
+
+It is important to note that one of our team members works at ProRail, so this made communication hard, as they were often involved in communication from both sides. To resolve this we clearly communicated with all the involved parties that our project manager is the main point of communication. 
+
+Moreover, we continued processing the data by creating a numerical dataset that can be used to run the model. This way we could try to run a logistic regression and make visualisations to get more insights into how we will answer the research questions. 
 
 ## Week 6
 - verder werken aan regressiemodel 
 - presentatie afmaken 
 - midterm meeting deze week
 - feedback verwerkt
+Minutes from the midterm meeting are also available in the ["Meetings"](https://drive.google.com/drive/folders/1Z9cKcHmwXPcj2OVyrGjCXdR1x_C_p786?usp=sharing) folder. 
 
 ## Week 7
 - update company supervisor, go back to bsuiness value, ask questions
