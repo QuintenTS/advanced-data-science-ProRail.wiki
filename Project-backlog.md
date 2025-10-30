@@ -2,7 +2,10 @@
 This contains a description of our activities and collaboration for each week. Each TA meeting had an agenda and minutes, which is saved into the Google drive in the folder ["Meetings"](https://drive.google.com/drive/folders/1Z9cKcHmwXPcj2OVyrGjCXdR1x_C_p786?usp=sharing). Some group meeting were more relevant than others, so this folder also contains several minutes on group meetings. 
 
 The image below contains a general planning as a Gantt chart:
-<img width="1302" height="363" alt="image" src="https://github.com/user-attachments/assets/139f15ff-295b-40c2-9cf8-5d31caac7272" />
+<img width="1300" height="362" alt="image" src="https://github.com/user-attachments/assets/d5723b3a-ca5d-4d22-b2cc-ab2578e888c5" />
+Blue = activities
+Yellow = meetings with TA
+Red = deadlines
 
 ## Week 2
 After the group formation was published, we made a group chat. This way communication is easier. Furthermore, we created a Google Drive and GitHub repository for online collaboration. Because we already had access to the raw data, we could start the data exploration phase. After taking a first look, we had some questions for ProRail. We met together online to discuss what we exactly wanted to ask ProRail. Afterwards, we sent an email to plan in an online meeting to ask these questions and also plan in a midterm meeting. 
