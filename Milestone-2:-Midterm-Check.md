@@ -1,1 +1,1 @@
-_midterm presentation_
+Midterm presentation can be found in the repository under the name "Midtermppt (1).pptx".
