@@ -36,18 +36,16 @@ Furthermore, we decided as a group we did not fully utilize the expertise of the
 ## Week 7
 Based on the last week, we had some mail contact with the company supervisor. We formulated more specific questions and tried to get a better understanding of how they would like to see the final product (e.g dashboard). Thus, we worked on a datastory telling, a dashboard, and better visualisations for the presentation to clearly explain the process. This week was quite busy in terms of other courses and deadlines, so we did not make any major decisions or changes, but more so processed feedback and continued reporting on what we did have. 
 
-Before we created the wiki, the backlog was recorded in a Google docs, here is an[intermediate version of the backlog](https://docs.google.com/document/d/1xs5vwZpOR-hI5WL6t-0lW4Yj53WKNgo7u-Ut_n7RXL8/edit?tab=t.0#heading=h.y4mmmu8ikmtc)
+Before we created the wiki, the backlog was recorded in a Google docs, here is an [intermediate version of the backlog](https://docs.google.com/document/d/1xs5vwZpOR-hI5WL6t-0lW4Yj53WKNgo7u-Ut_n7RXL8/edit?tab=t.0#heading=h.y4mmmu8ikmtc)
 
 ## Week 8
-- explore rejected data
-- renew numeric dataset
-- cleaned dataset
+Because our repository was private, we could not create a wiki. The teaching team stressed that a wiki is very useful, so we decided to make our repository public. However, the dataset contains sensitive information, so the CSV's that are created from the code, were deleted. 
+We were planning on exploring rejected data further and group the locations differently, but eventually decided that we make better use of the limited time. So, we invest time in the moment of submission, because it was apparent from the midterm meeting that this is more interesting.  
+
+To answer all the research questions, we had to make iterations to the cleaned dataset, so we can for instance compare columns. Besides, because we decided to not further explore the grouping of locations, we had to renew the numeric dataset.
 
 ## Week 9
-- final cleaning code
-- final visualisations
-- backlog
-- hand in report
+This week was all about finalizing the project. On Monday we had a final group meeting to motivate each other for this final sprint and handle other errors, such as removing the outliers. Because the presentation itself is later, we prioritized finishing the report. In order to achieve this, we had to decide on a final cleaning code, visualisations, and finish the backlog. The deadline was pushed back by two days, which really helped increasing the quality of the report. On Tuesday there was a pitch your project presentation. This way we know what is the most appealing way of presenting our results to the teaching team, our company supervisor and other project teams. 
 
 ## Week 10
 The most important thing this week is preparing for the end presentation. On Monday we make the final adjustments, finish and practice the presentation. The previous week we also had a trial run with the TA, so we had time over the weekend to improve the presentation. Ultimately, to make it more professional and gain more confidence in our presentation skills. The trial run on Monday is to practice for time constraints and to see if every group member has the skill to clearly convey the complexity of the project. Afterwards we ask questions to each other to practice giving clear answers.
