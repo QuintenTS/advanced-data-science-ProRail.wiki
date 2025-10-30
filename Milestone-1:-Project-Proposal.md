@@ -1,1 +1,1 @@
-_doc with proposal_
+Final [project proposal](https://docs.google.com/document/d/175FCCykNeTJr4XN5Y7vux9Raw7yq6dcr/edit?usp=drive_link&ouid=110348356066696743808&rtpof=true&sd=true) in Google Drive.
