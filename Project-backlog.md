@@ -1,5 +1,5 @@
 # Backlog diary
-A description of our activities and collaboration for each week. 
+A description of our activities and collaboration for each week. Each TA meeting had an agenda and minutes, which is saved into the Google drive in the folder ["Meetings"](https://drive.google.com/drive/folders/1Z9cKcHmwXPcj2OVyrGjCXdR1x_C_p786?usp=sharing). 
 
 ## Week 2
 After the group formation was published, we made a group chat. This way communication is easier. Furthermore, we created a Google Drive and GitHub repository for online collaboration. Because we already had access to the raw data, we could start the data exploration phase. After taking a first look, we had some questions for ProRail. We met together online to discuss what we exactly wanted to ask ProRail. Afterwards, we sent an email to plan in an online meeting to ask these questions and also plan in a midterm meeting. 
@@ -10,15 +10,13 @@ The day after we met up with the group again to discuss how we are going to clea
 On Friday we received an email from our TA with an introduction and information about our first deadline, Milestone 1. On the weekend we started working on the project proposal, which needed to be handed in the Tuesday afterwards.
 
 ## Week 4
-On Monday we met up and finished the project proposal. Additionally, we planned in a meeting with our TA to meet him and get some feedback on the proposal and the work so far. On Tuesday was our first meeting
-- project manager aangewezen
-- feedback gekregen op proposal
-- proposal ingeleverd
-- zie notulen van meeting 
-- weekly meetings gepland 
-- data verder cleanen
-- sprint planning beter indelen
-- first tests on cleaned data 
+On Monday we met up and finished the project proposal. Additionally, we planned in a meeting with our TA to meet him and get some feedback on the proposal and the work so far. On Tuesday was our first meeting with the TA where we did the following:
+- Assigned a Project Manager
+- Received feedback on the project proposal and project management
+- Planned in weekly TA meetings
+As aforementioned, the minutes for every TA meeting can be found in the Google Drive. 
+
+Afterwards, we finished the proposal by processing the TA feedback, continued with refining the code for data cleaning, and started first test on the cleaned data. Furthermore, we updated our project management by making the sprint planning more detailed. 
 
 ## Week 5
 - miscommunicatie met teaching team/prorail
