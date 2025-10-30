@@ -3,9 +3,10 @@ This contains a description of our activities and collaboration for each week. E
 
 The image below contains a general planning as a Gantt chart:
 <img width="1300" height="362" alt="image" src="https://github.com/user-attachments/assets/d5723b3a-ca5d-4d22-b2cc-ab2578e888c5" />
-Blue = activities
-Yellow = meetings with TA
-Red = deadlines
+
+- Blue = activities
+- Yellow = meetings with TA
+- Red = deadlines
 
 ## Week 2
 After the group formation was published, we made a group chat. This way communication is easier. Furthermore, we created a Google Drive and GitHub repository for online collaboration. Because we already had access to the raw data, we could start the data exploration phase. After taking a first look, we had some questions for ProRail. We met together online to discuss what we exactly wanted to ask ProRail. Afterwards, we sent an email to plan in an online meeting to ask these questions and also plan in a midterm meeting. 
