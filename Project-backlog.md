@@ -1,5 +1,31 @@
 # Backlog diary
-This contains a description of our activities and collaboration for each week. Each TA meeting had an agenda and minutes, which is saved into the Google drive in the folder ["Meetings"](https://drive.google.com/drive/folders/1Z9cKcHmwXPcj2OVyrGjCXdR1x_C_p786?usp=sharing). Some group meeting were more relevant than others, so this folder also contains several minutes on group meetings.   
+This contains a description of our activities and collaboration for each week. Each TA meeting had an agenda and minutes, which is saved into the Google drive in the folder ["Meetings"](https://drive.google.com/drive/folders/1Z9cKcHmwXPcj2OVyrGjCXdR1x_C_p786?usp=sharing). Some group meeting were more relevant than others, so this folder also contains several minutes on group meetings. 
+
+The image below contains a general planning as a Gantt chart:
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-f1fae8d7-7fff-be76-5cc8-6c12e02693d6"><div dir="ltr" style="margin-left:0pt;" align="left">
+Task | Definition of Done | 8-sep | 15-sep | 22-sep | 29-sep | 6-okt | 13-okt | 20-okt | 27-okt | 3-nov
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 | Sprint 5 | Sprint 6 | Sprint 7 | Sprint 8 | Sprint 9
+Group formation | Added to group chat |   |   |   |   |   |   |   |   |  
+Data exploration | Documented in backlog |   |   |   |   |   |   |   |   |  
+Meeting with TA | Minutes added to backlog |   |   |   |   |   |   |   |   |  
+Data cleaning | Defined rows and columns removed |   |   |   |   |   |   |   |   |  
+Milestone 1: Project proposal | Assignment handed in on BS |   |   |   |   |   |   |   |   |  
+Generate numeric dataset | Code runs without errors |   |   |   |   |   |   |   |   |  
+Try linear regression models | Code runs without errors |   |   |   |   |   |   |   |   |  
+Milestone 2: Midterm check | Midterm meeting |   |   |   |   |   |   |   |   |  
+Incorporate feedback | Session with professor |   |   |   |   |   |   |   |   |  
+Finish backlog | Documented in backlog |   |   |   |   |   |   |   |   |  
+Update Github | Documents in GitHub |   |   |   |   |   |   |   |   |  
+Milestone 3: Project portfolio submission | Assignment handed in on BS |   |   |   |   |   |   |   |   |  
+Milestone 4: Final presentation | Final presentation session |   |   |   |   |   |   |   |   |  
+
+</div></b><!--EndFragment-->
+</body>
+</html>  
 
 ## Week 2
 After the group formation was published, we made a group chat. This way communication is easier. Furthermore, we created a Google Drive and GitHub repository for online collaboration. Because we already had access to the raw data, we could start the data exploration phase. After taking a first look, we had some questions for ProRail. We met together online to discuss what we exactly wanted to ask ProRail. Afterwards, we sent an email to plan in an online meeting to ask these questions and also plan in a midterm meeting. 
