@@ -1,17 +1,3 @@
-# Sprint 1
+Sprint reviews can be found in the [sprint planning Excel](https://docs.google.com/spreadsheets/d/1AhKPWEFEdTLUVR9UldVOJnaR1EPhml0DIV9aVJT60WQ/edit?gid=0#gid=0). 
 
-# Sprint 2
-
-# Sprint 3
-
-# Sprint 4
-
-# Sprint 5
-
-# Sprint 6
-
-# Sprint 7
-
-# Sprint 8
-
-# Sprint 9
+Overall, the sprints worked very well, because everyone had their own responsibility, so we divided the tasks accordingly. Everyone's part was clear and the team was very structured, even in the early stages. Because this was established early on, we found that a small recap at every group meeting was most efficient use of our time. This is because every team member made a good contribution and we did not experience any issues in the collaboration.
