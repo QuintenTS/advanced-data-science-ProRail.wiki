@@ -27,18 +27,16 @@ It is important to note that one of our team members works at ProRail, so this m
 Moreover, we continued processing the data by creating a numerical dataset that can be used to run the model. This way we could try to run a logistic regression and make visualisations to get more insights into how we will answer the research questions. 
 
 ## Week 6
-- verder werken aan regressiemodel 
-- presentatie afmaken 
-- midterm meeting deze week
-- feedback verwerkt
-Minutes from the midterm meeting are also available in the ["Meetings"](https://drive.google.com/drive/folders/1Z9cKcHmwXPcj2OVyrGjCXdR1x_C_p786?usp=sharing) folder. 
+Next to continue our work on the regression model, we had to prepare the presentation for the midterm meeting. At this meeting we presented our work so far, and received feedback from the teaching team and the company supervisor. Here we were reminded of the business value and that when following the bathtub model, it is now time to go up to the original assignment again. So, instead of working on the model, we started thinking about possible demo's and dashboards.  
+
+Minutes from the midterm meeting are also available in the ["Meetings"](https://drive.google.com/drive/folders/1Z9cKcHmwXPcj2OVyrGjCXdR1x_C_p786?usp=sharing) folder. Documenting this was very helpful, because we could easily retrieve what was said and process the feedback. The company supervisor emphasized what parts are most interesting to the company. Based on this we decided to prioritize the moment between requesting and operations. Additionally, we wanted to elaborate the model with more rejected data, so we decided to further explore this. 
+
+Furthermore, we decided as a group we did not fully utilize the expertise of the company supervisor and from then more actively started asking questions. This is also because one of our team members already has a lot of knowledge.  
 
 ## Week 7
-- update company supervisor, go back to bsuiness value, ask questions
-- grouping locations 
-- start reporting
-- explore rejected data
-- datastory 
+Based on the last week, we had some mail contact with the company supervisor. We formulated more specific questions and tried to get a better understanding of how they would like to see the final product (e.g dashboard). Thus, we worked on a datastory telling, a dashboard, and better visualisations for the presentation to clearly explain the process. This week was quite busy in terms of other courses and deadlines, so we did not make any major decisions or changes, but more so processed feedback and continued reporting on what we did have. 
+
+Before we created the wiki, the backlog was recorded in a Google docs, here is an[intermediate version of the backlog](https://docs.google.com/document/d/1xs5vwZpOR-hI5WL6t-0lW4Yj53WKNgo7u-Ut_n7RXL8/edit?tab=t.0#heading=h.y4mmmu8ikmtc)
 
 ## Week 8
 - explore rejected data
