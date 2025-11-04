@@ -1,1 +1,1 @@
-Final presentation will be held on Tuesday November 4. The final PowerPoint is not finished yet at this time, but will be handed in on [BrightSpace](https://brightspace.tudelft.nl/d2l/lms/dropbox/user/folder_submit_files.d2l?db=156255&grpid=817778&isprv=0&bp=0&ou=774470) 
+Final presentation was held on Tuesday November 4. The final PowerPoint can be found in our [Google Drive](https://docs.google.com/presentation/d/16q_AL12z4hN7l9vquyZbG8BohaATsqgf/edit?slide=id.p1#slide=id.p1) in the "Final doucments" map, along with the final report. It is also handed in on BrightSpace.  
